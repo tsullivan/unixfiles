@@ -11,6 +11,7 @@
 	filemode = false
 	compression = 0
 	symlinks = false
+	fsmonitor = false
 
 [push]
 	default = current
@@ -61,3 +62,6 @@
 
 [hub]
   protocol = ssh
+
+[include]
+  path = ~/.gitconfig.local
