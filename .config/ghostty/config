@@ -25,4 +25,6 @@ bell-features = system,attention
 
 # theme = light:seoul256-light,dark:seoul256-dark
 # theme = seoul256-dark
-theme = light:Tomorrow,dark:Tomorrow Night Eighties
+# theme = light:Tomorrow,dark:Tomorrow Night Eighties
+# theme = light:blueberry-light,dark:blueberry-dark
+theme = light:nvim-default-light,dark:nvim-default-dark

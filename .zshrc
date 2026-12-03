@@ -122,3 +122,7 @@ export PATH="$HOME/.local/bin:$PATH"
 # fi
 #
 #
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/tsullivan/.local/bin:$PATH"
